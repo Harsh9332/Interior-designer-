@@ -1,0 +1,21 @@
+.cta {
+  padding: var(--space-2xl) 0;
+  text-align: center;
+}
+
+.ctaContainer {
+  max-width: var(--narrow-width);
+  margin: 0 auto;
+  padding: 0 var(--space-md);
+}
+
+.ctaTitle {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: var(--space-sm);
+}
+
+.ctaText {
+  font-size: 1.125rem;
+  color: var(--color-charcoal);
+  margin-bottom: var(--space-md);
+}
