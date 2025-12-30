@@ -1,0 +1,431 @@
+.main {
+  overflow-x: hidden;
+}
+
+/* Introduction */
+.introduction {
+  padding: var(--spacing-2xl) var(--container-padding);
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.introContent {
+  padding: 0 1rem;
+}
+
+.label {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.introTitle {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 400;
+  color: var(--color-text);
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.introText {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--color-text-light);
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Services List */
+.servicesList {
+  padding: var(--spacing-xl) 0;
+}
+
+.serviceItem {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: var(--spacing-xl) var(--container-padding);
+  align-items: center;
+}
+
+.serviceItem.reverse {
+  direction: rtl;
+}
+
+.serviceItem.reverse > * {
+  direction: ltr;
+}
+
+.serviceImage {
+  position: relative;
+  aspect-ratio: 4/5;
+  overflow: hidden;
+  background-color: var(--color-background-alt);
+}
+
+.serviceImage img {
+  transition: transform var(--transition-slow);
+}
+
+.serviceItem:hover .serviceImage img {
+  transform: scale(1.05);
+}
+
+.serviceContent {
+  padding: 2rem 0;
+}
+
+.serviceNumber {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  color: var(--color-secondary);
+  letter-spacing: 0.1em;
+  margin-bottom: 1rem;
+}
+
+.serviceTitle {
+  font-family: var(--font-heading);
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: 400;
+  color: var(--color-text);
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.serviceDescription {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: var(--color-text-light);
+  margin-bottom: 2rem;
+}
+
+.serviceFeatures {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem 1.5rem;
+}
+
+.serviceFeatures li {
+  font-size: 0.95rem;
+  color: var(--color-text);
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.serviceFeatures li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--color-secondary);
+  font-weight: 600;
+}
+
+/* Process */
+.process {
+  background-color: var(--color-background-alt);
+  padding: var(--spacing-2xl) var(--container-padding);
+}
+
+.processHeader {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 4rem;
+}
+
+.processTitle {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 400;
+  color: var(--color-text);
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.processSubtitle {
+  font-size: 1.1rem;
+  color: var(--color-text-light);
+  line-height: 1.6;
+}
+
+.processGrid {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 2rem;
+}
+
+.processStep {
+  text-align: center;
+  padding: 2rem 1rem;
+  position: relative;
+}
+
+.processStep::after {
+  content: "→";
+  position: absolute;
+  top: 2rem;
+  right: -1rem;
+  font-size: 1.5rem;
+  color: var(--color-secondary);
+  opacity: 0.3;
+}
+
+.processStep:last-child::after {
+  display: none;
+}
+
+.stepNumber {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  color: var(--color-secondary);
+  margin-bottom: 1rem;
+  line-height: 1;
+}
+
+.stepTitle {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: var(--color-text);
+  margin-bottom: 0.75rem;
+  line-height: 1.3;
+}
+
+.stepDescription {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--color-text-light);
+}
+
+/* Fees */
+.fees {
+  padding: var(--spacing-2xl) var(--container-padding);
+  background-color: var(--color-primary);
+  text-align: center;
+}
+
+.feesContent {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.fees .label {
+  color: var(--color-secondary);
+}
+
+.feesTitle {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 400;
+  color: white;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.feesText {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 2.5rem;
+}
+
+.feesLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  background-color: white;
+  padding: 1rem 2.5rem;
+  text-decoration: none;
+  transition: all var(--transition-normal);
+}
+
+.feesLink:hover {
+  background-color: var(--color-secondary);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.arrow {
+  font-size: 1.25rem;
+  transition: transform var(--transition-normal);
+}
+
+.feesLink:hover .arrow {
+  transform: translateX(5px);
+}
+
+/* Responsive - Tablet */
+@media (max-width: 1024px) {
+  .serviceItem {
+    gap: 3rem;
+  }
+
+  .processGrid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+
+  .processStep::after {
+    display: none;
+  }
+
+  .serviceFeatures {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+}
+
+/* Responsive - Mobile */
+@media (max-width: 768px) {
+  .introduction {
+    padding: var(--spacing-xl) var(--container-padding);
+  }
+
+  .serviceItem {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: var(--spacing-lg) var(--container-padding);
+  }
+
+  .serviceItem.reverse {
+    direction: ltr;
+  }
+
+  .serviceImage {
+    aspect-ratio: 16/10;
+  }
+
+  .serviceContent {
+    padding: 0;
+  }
+
+  .serviceFeatures {
+    grid-template-columns: 1fr;
+  }
+
+  .processGrid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .processStep {
+    padding: 1.5rem;
+    border-bottom: 1px solid var(--color-border, #e5e5e5);
+  }
+
+  .processStep:last-child {
+    border-bottom: none;
+  }
+
+  .stepNumber {
+    font-size: 2rem;
+  }
+
+  .stepTitle {
+    font-size: 1.15rem;
+  }
+
+  .feesLink {
+    padding: 0.9rem 2rem;
+    font-size: 0.8rem;
+  }
+
+  .feesLink:hover {
+    transform: none;
+  }
+}
+
+/* Responsive - Small Mobile */
+@media (max-width: 480px) {
+  .introTitle,
+  .processTitle,
+  .feesTitle,
+  .serviceTitle {
+    font-size: 1.75rem;
+  }
+
+  .introText,
+  .processSubtitle,
+  .feesText,
+  .serviceDescription {
+    font-size: 1rem;
+  }
+
+  .label {
+    font-size: 0.7rem;
+  }
+
+  .serviceNumber {
+    font-size: 0.9rem;
+  }
+
+  .serviceFeatures li {
+    font-size: 0.9rem;
+  }
+
+  .stepNumber {
+    font-size: 1.75rem;
+  }
+
+  .stepTitle {
+    font-size: 1.05rem;
+  }
+
+  .stepDescription {
+    font-size: 0.85rem;
+  }
+
+  .processStep {
+    padding: 1.25rem 0.5rem;
+  }
+
+  .feesLink {
+    padding: 0.85rem 1.75rem;
+    font-size: 0.75rem;
+  }
+
+  .arrow {
+    font-size: 1.1rem;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .serviceImage img,
+  .feesLink,
+  .arrow {
+    transition: none;
+  }
+
+  .serviceItem:hover .serviceImage img {
+    transform: none;
+  }
+
+  .feesLink:hover {
+    transform: none;
+  }
+
+  .feesLink:hover .arrow {
+    transform: none;
+  }
+}

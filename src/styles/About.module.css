@@ -1,0 +1,303 @@
+.main {
+  overflow-x: hidden;
+}
+
+/* Story Section */
+.story {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  padding: var(--spacing-2xl) var(--container-padding);
+  max-width: var(--container-width);
+  margin: 0 auto;
+}
+
+.storyContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.label {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.storyTitle {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 2rem;
+}
+
+.storyText p {
+  font-size: 1.1rem;
+  color: var(--color-text-light);
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+.storyImages {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.storyImageLarge {
+  position: relative;
+  grid-column: span 2;
+  aspect-ratio: 16/10;
+}
+
+.storyImageSmall {
+  position: relative;
+  aspect-ratio: 1;
+}
+
+/* Philosophy */
+.philosophy {
+  background-color: var(--color-background-alt);
+  padding: var(--spacing-2xl) var(--container-padding);
+}
+
+.philosophyContent {
+  max-width: var(--container-width);
+  margin: 0 auto;
+}
+
+.philosophyTitle {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+.principles {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.principle {
+  text-align: center;
+  padding: 2rem;
+}
+
+.principleNumber {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  color: var(--color-secondary);
+  margin-bottom: 1rem;
+}
+
+.principle h3 {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.principle p {
+  color: var(--color-text-light);
+  font-size: 0.95rem;
+}
+
+/* Team */
+.team {
+  padding: var(--spacing-2xl) var(--container-padding);
+  max-width: var(--container-width);
+  margin: 0 auto;
+}
+
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.sectionTitle {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 1rem;
+}
+
+.sectionSubtitle {
+  font-size: 1.1rem;
+  color: var(--color-text-light);
+}
+
+.teamGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.teamMember {
+  text-align: center;
+}
+
+.memberImage {
+  position: relative;
+  aspect-ratio: 3/4;
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+}
+
+.memberImage img {
+  transition: transform var(--transition-slow);
+}
+
+.teamMember:hover .memberImage img {
+  transform: scale(1.05);
+}
+
+.memberName {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.memberRole {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--color-secondary);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.memberBio {
+  font-size: 0.9rem;
+  color: var(--color-text-light);
+}
+
+/* Awards */
+.awards {
+  background-color: var(--color-primary);
+  padding: var(--spacing-2xl) var(--container-padding);
+}
+
+.awardsContent {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.awardsTitle {
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: white;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.awardsContent .label {
+  text-align: center;
+  display: block;
+}
+
+.awardsList {
+  display: flex;
+  flex-direction: column;
+}
+
+.awardItem {
+  display: flex;
+  align-items: center;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.awardItem:first-child {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.awardYear {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  color: var(--color-secondary);
+  width: 100px;
+}
+
+.awardDetails {
+  flex: 1;
+}
+
+.awardName {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  color: white;
+  margin-bottom: 0.25rem;
+}
+
+.awardOrg {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Press */
+.press {
+  padding: var(--spacing-2xl) var(--container-padding);
+  text-align: center;
+}
+
+.pressLogos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 3rem;
+  max-width: var(--container-width);
+  margin: 0 auto;
+}
+
+.pressLogo {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-style: italic;
+  color: var(--color-text-muted);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .story {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .principles {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .teamGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .principles {
+    grid-template-columns: 1fr;
+  }
+  
+  .teamGrid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  
+  .awardItem {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.5rem;
+  }
+  
+  .awardYear {
+    width: auto;
+  }
+  
+  .pressLogos {
+    gap: 2rem;
+  }
+  
+  .pressLogo {
+    font-size: 1.25rem;
+  }
+}

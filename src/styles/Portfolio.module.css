@@ -1,0 +1,238 @@
+.main {
+  overflow-x: hidden;
+}
+
+/* Filter Section */
+.filterSection {
+  padding: var(--spacing-xl) var(--container-padding);
+  background-color: var(--color-background);
+  border-bottom: 1px solid var(--color-border, #e5e5e5);
+}
+
+.filterContainer {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.filterBtn {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-light);
+  background: transparent;
+  border: 1px solid var(--color-border, #e5e5e5);
+  padding: 0.75rem 2rem;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  white-space: nowrap;
+}
+
+.filterBtn:hover {
+  color: var(--color-text);
+  border-color: var(--color-text-light);
+  transform: translateY(-2px);
+}
+
+.filterBtn.active {
+  color: white;
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.filterBtn.active:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* Projects Section */
+.projectsSection {
+  padding: var(--spacing-2xl) var(--container-padding);
+  max-width: var(--container-width);
+  margin: 0 auto;
+  min-height: 400px;
+}
+
+.projectsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem 2rem;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Stats Section */
+.stats {
+  background-color: var(--color-background-alt);
+  padding: var(--spacing-2xl) var(--container-padding);
+}
+
+.statsGrid {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 3rem;
+}
+
+.statItem {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.statNumber {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 400;
+  color: var(--color-secondary);
+  line-height: 1;
+  margin-bottom: 0.75rem;
+}
+
+.statLabel {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--color-text-light);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+/* Empty State (Optional) */
+.projectsGrid:empty::after {
+  content: "No projects found in this category.";
+  display: block;
+  text-align: center;
+  color: var(--color-text-light);
+  font-size: 1.1rem;
+  padding: 3rem;
+  grid-column: 1 / -1;
+}
+
+/* Responsive - Tablet */
+@media (max-width: 1024px) {
+  .projectsGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem 1.5rem;
+  }
+
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+
+  .filterBtn {
+    padding: 0.7rem 1.75rem;
+    font-size: 0.8rem;
+  }
+}
+
+/* Responsive - Mobile */
+@media (max-width: 768px) {
+  .filterSection {
+    padding: var(--spacing-lg) var(--container-padding);
+  }
+
+  .filterContainer {
+    gap: 0.75rem;
+  }
+
+  .filterBtn {
+    padding: 0.65rem 1.5rem;
+    font-size: 0.75rem;
+  }
+
+  .filterBtn:hover {
+    transform: none;
+  }
+
+  .projectsSection {
+    padding: var(--spacing-xl) var(--container-padding);
+  }
+
+  .projectsGrid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem 1rem;
+  }
+
+  .statItem {
+    padding: 1.5rem 0.5rem;
+  }
+
+  .statNumber {
+    font-size: 2.5rem;
+  }
+
+  .statLabel {
+    font-size: 0.8rem;
+  }
+}
+
+/* Responsive - Small Mobile */
+@media (max-width: 480px) {
+  .filterContainer {
+    gap: 0.5rem;
+  }
+
+  .filterBtn {
+    padding: 0.6rem 1.25rem;
+    font-size: 0.7rem;
+  }
+
+  .projectsGrid {
+    gap: 1.5rem;
+  }
+
+  .statsGrid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .statItem {
+    padding: 1rem;
+  }
+
+  .statNumber {
+    font-size: 2.25rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .statLabel {
+    font-size: 0.75rem;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .projectsGrid {
+    animation: none;
+  }
+
+  .filterBtn:hover {
+    transform: none;
+  }
+}
