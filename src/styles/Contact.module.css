@@ -18,7 +18,7 @@
 }
 
 .infoItem h3 {
-  font-family: var(--font-heading);
+  font-family: 'Playfair Display', var(--font-heading);
   font-size: 1.25rem;
   font-weight: 400;
   color: var(--color-text);
@@ -85,7 +85,7 @@
 }
 
 .formTitle {
-  font-family: var(--font-heading);
+  font-family: 'Playfair Display', var(--font-heading);
   font-size: clamp(2rem, 4vw, 3rem);
   font-weight: 400;
   color: var(--color-text);

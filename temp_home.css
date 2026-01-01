@@ -1,0 +1,32 @@
+.testimonial {
+  background: var(--color-background-alt);
+  padding: var(--spacing-2xl) var(--container-padding);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.quote {
+  font-family: var(--font-heading);
+  font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+  font-style: italic;
+  color: var(--color-primary);
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.author {
+  display: block;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-secondary);
+  font-style: normal;
+  margin-bottom: 0.25rem;
+}
+
+.authorTitle {
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  color: var(--color-text-light);
+}

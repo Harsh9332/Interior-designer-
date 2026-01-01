@@ -35,21 +35,25 @@ const awards = [
     year: "2024",
     title: "Best Luxury Interior Design",
     organization: "Design Awards",
+    icon: <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z"/></svg>
   },
   {
     year: "2023",
     title: "Designer of the Year",
     organization: "Interior Excellence",
+    icon: <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M5 16L3 5L8.5 12L12 4L15.5 12L21 5L19 16H5ZM12 18C13.1 18 14 18.9 14 20S13.1 22 12 22 10 21.1 10 20 10.9 18 12 18Z"/></svg>
   },
   {
     year: "2023",
     title: "Best Country House Design",
     organization: "Home & Garden Awards",
+    icon: <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"/></svg>
   },
   {
     year: "2022",
     title: "Innovation in Design",
     organization: "Architecture Today",
+    icon: <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C13.1 2 14 2.9 14 4C14 5.1 13.1 6 12 6C10.9 6 10 5.1 10 4C10 2.9 10.9 2 12 2ZM21 9V7L15 13L13.5 7.5C13.1 6.8 12.4 6.3 11.7 6.3H12.3C11.6 6.3 10.9 6.8 10.5 7.5L9 13L3 7V9L9 15L10.5 9.5L12 15L21 9Z"/></svg>
   },
 ];
 
@@ -193,8 +197,13 @@ export default function About() {
         {/* Awards */}
         <section className={styles.awards}>
           <div className={styles.awardsContent}>
-            <span className={styles.label}>Recognition</span>
-            <h2 className={styles.awardsTitle}>Awards & Accolades</h2>
+            <div className={styles.awardsHeader}>
+              <span className={styles.label}>RECOGNITION</span>
+              <h2 className={styles.awardsTitle}>Awards & Accolades</h2>
+              <p className={styles.awardsDescription}>
+                Our commitment to excellence has been recognized by leading design organizations worldwide.
+              </p>
+            </div>
             <div className={styles.awardsList}>
               {awards.map((award, index) => (
                 <div key={index} className={styles.awardItem}>
@@ -205,24 +214,10 @@ export default function About() {
                       {award.organization}
                     </span>
                   </div>
+                  <div className={styles.awardIcon}>{award.icon}</div>
                 </div>
               ))}
             </div>
-          </div>
-        </section>
-
-        {/* Press */}
-        <section className={styles.press}>
-          <div className={styles.sectionHeader}>
-            <span className={styles.label}>As Seen In</span>
-            <h2 className={styles.sectionTitle}>Press & Publications</h2>
-          </div>
-          <div className={styles.pressLogos}>
-            <div className={styles.pressLogo}>Architectural Digest</div>
-            <div className={styles.pressLogo}>House & Garden</div>
-            <div className={styles.pressLogo}>Elle Decor</div>
-            <div className={styles.pressLogo}>Homes & Gardens</div>
-            <div className={styles.pressLogo}>World of Interiors</div>
           </div>
         </section>
       </main>
