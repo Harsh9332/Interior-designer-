@@ -376,9 +376,9 @@ export default function ProjectDetail() {
 
         {/* Navigation */}
         <section className={styles.navigation}>
-          <Link href="/portfolio" className={styles.backLink}>
+          <Link href="/projects" className={styles.backLink}>
             <span className={styles.arrow}>←</span>
-            Back to Portfolio
+            Back to projects
           </Link>
         </section>
       </main>
