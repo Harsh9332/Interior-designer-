@@ -127,22 +127,40 @@ button {
   color: white;
 }
 
-/* Scrollbar */
+/* Scrollbar - Luxury Design */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 12px;
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--color-background-alt);
+  background: linear-gradient(180deg, #f8f7f5 0%, #ede8e0 100%);
+  border-radius: 10px;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--color-secondary);
-  border-radius: 4px;
+  background: linear-gradient(180deg, #b08d57 0%, #8b6914 50%, #b08d57 100%);
+  border-radius: 10px;
+  border: 2px solid #f8f7f5;
+  box-shadow: 0 2px 8px rgba(176, 141, 87, 0.3);
+  transition: all 0.3s ease;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--color-primary);
+  background: linear-gradient(180deg, #d4af37 0%, #b08d57 50%, #d4af37 100%);
+  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.4);
+  transform: scale(1.05);
+}
+
+::-webkit-scrollbar-thumb:active {
+  background: linear-gradient(180deg, #8b6914 0%, #6b5011 50%, #8b6914 100%);
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Firefox Scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #b08d57 #f8f7f5;
 }
 
 /* Focus Styles */

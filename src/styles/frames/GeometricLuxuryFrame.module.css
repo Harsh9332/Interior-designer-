@@ -1,0 +1,160 @@
+/* components/frames/GeometricLuxuryFrame.module.css */
+.frame {
+  position: relative;
+  padding: 4rem 3rem;
+  background: rgba(255, 255, 255, 0.97);
+  border: 2px solid currentColor;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+/* Corner Triangles */
+.triangle {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  z-index: 4;
+  overflow: hidden;
+}
+
+.triangle svg {
+  width: 100%;
+  height: 100%;
+}
+
+.tl {
+  top: 0;
+  left: 0;
+}
+
+.tr {
+  top: 0;
+  right: 0;
+}
+
+.bl {
+  bottom: 0;
+  left: 0;
+}
+
+.br {
+  bottom: 0;
+  right: 0;
+}
+
+/* Edge Decorations */
+.edgeDecor {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.topEdge,
+.bottomEdge {
+  position: absolute;
+  left: 120px;
+  right: 120px;
+  height: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topEdge {
+  top: 10px;
+}
+
+.bottomEdge {
+  bottom: 10px;
+}
+
+.leftEdge,
+.rightEdge {
+  position: absolute;
+  top: 120px;
+  bottom: 120px;
+  width: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.leftEdge {
+  left: 10px;
+}
+
+.rightEdge {
+  right: 10px;
+}
+
+.edgeBlock {
+  width: 10px;
+  height: 10px;
+  background: currentColor;
+  transform: rotate(45deg);
+  opacity: 0.6;
+  animation: blockPulse 2s ease-in-out infinite;
+}
+
+.edgeBlock:nth-child(even) {
+  animation-delay: -1s;
+}
+
+@keyframes blockPulse {
+  0%,
+  100% {
+    opacity: 0.6;
+    transform: rotate(45deg) scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: rotate(45deg) scale(1.2);
+  }
+}
+
+/* Content */
+.content {
+  position: relative;
+  z-index: 5;
+}
+
+/* Animated Border */
+.animatedBorder {
+  position: absolute;
+  inset: -2px;
+  border: 2px solid currentColor;
+  opacity: 0;
+  z-index: 2;
+  animation: borderPulse 3s ease-in-out infinite;
+}
+
+@keyframes borderPulse {
+  0%,
+  100% {
+    opacity: 0;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.3;
+    transform: scale(1.02);
+  }
+}
+
+/* Variants */
+.gold {
+  color: #b08d57;
+}
+
+.platinum {
+  color: #e5e4e2;
+}
+
+.rose {
+  color: #b76e79;
+}
+
+.noir {
+  color: #1a1a1a;
+  background: rgba(250, 250, 250, 0.97);
+}

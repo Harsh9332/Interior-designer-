@@ -1,0 +1,253 @@
+.grandFrame {
+  position: relative;
+  padding: 4rem;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Variants */
+.gold {
+  --frame-color: #b08d57;
+  --frame-glow: rgba(176, 141, 87, 0.4);
+  --frame-bg: rgba(255, 255, 255, 0.95);
+  --frame-accent: #d4af37;
+}
+
+.platinum {
+  --frame-color: #e5e4e2;
+  --frame-glow: rgba(229, 228, 226, 0.5);
+  --frame-bg: rgba(20, 20, 20, 0.95);
+  --frame-accent: #c0c0c0;
+}
+
+.royal {
+  --frame-color: #4169e1;
+  --frame-glow: rgba(65, 105, 225, 0.4);
+  --frame-bg: rgba(255, 255, 255, 0.95);
+  --frame-accent: #6495ed;
+}
+
+.rosegold {
+  --frame-color: #b76e79;
+  --frame-glow: rgba(183, 110, 121, 0.4);
+  --frame-bg: rgba(255, 255, 255, 0.95);
+  --frame-accent: #e8b4bc;
+}
+
+/* Animated Glow Background */
+.glowBackground {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse at center,
+    var(--frame-glow) 0%,
+    transparent 70%
+  );
+  opacity: 0;
+  animation: pulseGlow 3s ease-in-out infinite;
+}
+
+@keyframes pulseGlow {
+  0%,
+  100% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+/* Multiple Border Layers */
+.borderLayer1 {
+  position: absolute;
+  inset: 20px;
+  border: 3px solid var(--frame-color);
+  pointer-events: none;
+}
+
+.borderLayer2 {
+  position: absolute;
+  inset: 30px;
+  border: 1px solid var(--frame-color);
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.borderLayer3 {
+  position: absolute;
+  inset: 40px;
+  border: 1px solid var(--frame-color);
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+/* Grand Corners */
+.grandCorner {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  color: var(--frame-color);
+  filter: drop-shadow(0 0 15px var(--frame-glow));
+  z-index: 3;
+  transition: all 0.5s ease;
+}
+
+.grandFrame:hover .grandCorner {
+  filter: drop-shadow(0 0 30px var(--frame-glow));
+}
+
+.tl {
+  top: 0;
+  left: 0;
+}
+.tr {
+  top: 0;
+  right: 0;
+}
+.bl {
+  bottom: 0;
+  left: 0;
+}
+.br {
+  bottom: 0;
+  right: 0;
+}
+
+.grandCornerSvg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Spiral Animation */
+.spiralGroup {
+  animation: drawSpiral 2s ease-out forwards;
+}
+
+@keyframes drawSpiral {
+  from {
+    stroke-dashoffset: 200;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.spiral {
+  stroke-dasharray: 200;
+}
+
+/* Ornamental Bars */
+.topBar,
+.bottomBar {
+  position: absolute;
+  left: 150px;
+  right: 150px;
+  height: 50px;
+  color: var(--frame-color);
+  filter: drop-shadow(0 0 8px var(--frame-glow));
+  z-index: 2;
+}
+
+.topBar {
+  top: 0;
+}
+.bottomBar {
+  bottom: 0;
+}
+
+.topBarSvg,
+.bottomBarSvg {
+  width: 100%;
+  height: 100%;
+}
+
+.leftBar,
+.rightBar {
+  position: absolute;
+  top: 150px;
+  bottom: 150px;
+  width: 50px;
+  color: var(--frame-color);
+  filter: drop-shadow(0 0 8px var(--frame-glow));
+  z-index: 2;
+}
+
+.leftBar {
+  left: 0;
+}
+.rightBar {
+  right: 0;
+}
+
+.sideBarSvg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Inner Frame */
+.innerFrame {
+  position: relative;
+  z-index: 1;
+  background: var(--frame-bg);
+  border-radius: 8px;
+  padding: 1rem;
+  width: 100%;
+}
+
+.content {
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .grandFrame {
+    padding: 2.5rem;
+  }
+
+  .grandCorner {
+    width: 100px;
+    height: 100px;
+  }
+
+  .topBar,
+  .bottomBar {
+    left: 100px;
+    right: 100px;
+  }
+
+  .leftBar,
+  .rightBar {
+    top: 100px;
+    bottom: 100px;
+  }
+}
+
+@media (max-width: 600px) {
+  .grandFrame {
+    padding: 1.5rem;
+  }
+
+  .grandCorner {
+    width: 60px;
+    height: 60px;
+  }
+
+  .topBar,
+  .bottomBar,
+  .leftBar,
+  .rightBar {
+    display: none;
+  }
+
+  .borderLayer1 {
+    inset: 10px;
+  }
+  .borderLayer2 {
+    inset: 15px;
+  }
+  .borderLayer3 {
+    display: none;
+  }
+}

@@ -1,0 +1,124 @@
+.frame {
+  position: relative;
+  padding: 3.5rem;
+}
+
+.gold {
+  --frame-color: #b08d57;
+  --frame-glow: rgba(176, 141, 87, 0.4);
+}
+
+.ivory {
+  --frame-color: #fffff0;
+  --frame-glow: rgba(255, 255, 240, 0.4);
+}
+
+.bronze {
+  --frame-color: #cd7f32;
+  --frame-glow: rgba(205, 127, 50, 0.4);
+}
+
+.scroll {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  color: var(--frame-color);
+  filter: drop-shadow(0 0 10px var(--frame-glow));
+  z-index: 2;
+  transition: all 0.4s ease;
+}
+
+.frame:hover .scroll {
+  filter: drop-shadow(0 0 20px var(--frame-glow));
+}
+
+.scrollTL {
+  top: 0;
+  left: 0;
+}
+.scrollTR {
+  top: 0;
+  right: 0;
+}
+.scrollBL {
+  bottom: 0;
+  left: 0;
+}
+.scrollBR {
+  bottom: 0;
+  right: 0;
+}
+
+.scrollSvg {
+  width: 100%;
+  height: 100%;
+}
+
+.line {
+  position: absolute;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--frame-color),
+    transparent
+  );
+}
+
+.lineTop,
+.lineBottom {
+  left: 100px;
+  right: 100px;
+  height: 2px;
+}
+
+.lineTop {
+  top: 25px;
+}
+.lineBottom {
+  bottom: 25px;
+}
+
+.lineLeft,
+.lineRight {
+  top: 100px;
+  bottom: 100px;
+  width: 2px;
+  background: linear-gradient(
+    180deg,
+    transparent,
+    var(--frame-color),
+    transparent
+  );
+}
+
+.lineLeft {
+  left: 25px;
+}
+.lineRight {
+  right: 25px;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 768px) {
+  .frame {
+    padding: 2rem;
+  }
+  .scroll {
+    width: 70px;
+    height: 70px;
+  }
+  .lineTop,
+  .lineBottom {
+    left: 70px;
+    right: 70px;
+  }
+  .lineLeft,
+  .lineRight {
+    top: 70px;
+    bottom: 70px;
+  }
+}
