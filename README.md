@@ -1,6 +1,18 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+# Eleganti - Luxury Interior Design Website
 
-## Getting Started
+A sophisticated Next.js website for a luxury interior design studio, featuring elegant animations, custom typography, and responsive design.
+
+## 🌟 Features
+
+- **Custom Typography**: Brown Sugar font from Canva for headings with elegant styling
+- **Dynamic Hero Section**: Image slideshow with unique titles and subtitles
+- **Responsive Design**: Fully optimized for mobile, tablet, and desktop
+- **Modern UI Components**: Ornamental frames, glass morphism effects, and smooth animations
+- **Multiple Pages**: Home, About, Projects, Services, Journal, and Contact
+- **Interactive Elements**: Project filtering, newsletter signup, contact forms
+- **Performance Optimized**: Font preloading, image optimization, and efficient CSS
+
+## 🚀 Getting Started
 
 First, run the development server:
 
@@ -16,25 +28,90 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
+## 📁 Project Structure
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.js`.
+```
+Eleganti/
+├── src/
+│   ├── components/          # Reusable React components
+│   │   ├── Hero.js         # Dynamic hero section
+│   │   ├── Navbar.js       # Navigation component
+│   │   ├── ProjectCard.js  # Project display cards
+│   │   └── frames/         # Ornamental frame components
+│   ├── pages/              # Next.js pages
+│   │   ├── index.js        # Home page
+│   │   ├── about.js        # About page
+│   │   ├── projects.js     # Portfolio page
+│   │   ├── services.js     # Services page
+│   │   ├── journal.js      # Blog/Journal page
+│   │   └── contact.js      # Contact page
+│   └── styles/             # CSS modules
+│       ├── Home.module.css
+│       ├── Hero.module.css
+│       └── [page].module.css
+├── public/
+│   ├── fonts/              # Custom fonts
+│   │   └── brown-sugar.woff2
+│   └── images/             # Project images
+└── README.md
+```
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+## 🎨 Design Features
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Typography
+- **Primary Font**: Brown Sugar (custom font from Canva)
+- **Secondary Fonts**: Playfair Display, Cormorant Garamond
+- **Font Weights**: 400 (normal), 500 (medium), 600 (semi-bold)
 
-## Learn More
+### Color Palette
+- **Primary Gold**: #b08d57, #d4af37
+- **Dark**: #1a1a1a, #2c2c2c
+- **Light**: #fafafa, #ffffff
+- **Text**: #666 (secondary), #1a1a1a (primary)
 
-To learn more about Next.js, take a look at the following resources:
+### Key Components
+- **Hero Section**: Dynamic slideshow with 8 interior design images
+- **Statistics Section**: Clean white background with responsive layout
+- **Project Cards**: Interactive cards with hover effects
+- **Ornamental Frames**: Decorative borders for content sections
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
+## 📱 Responsive Breakpoints
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Desktop**: 1200px+
+- **Tablet**: 768px - 1199px
+- **Mobile**: 320px - 767px
 
-## Deploy on Vercel
+## 🛠️ Technologies Used
+
+- **Framework**: Next.js 13+ (Pages Router)
+- **Styling**: CSS Modules with custom properties
+- **Images**: Next.js Image component with optimization
+- **Fonts**: Custom font loading with preload optimization
+- **Icons**: Custom SVG icons and illustrations
+
+## 🎯 Performance Optimizations
+
+- Font preloading for faster text rendering
+- Image optimization with Next.js Image component
+- CSS modules for scoped styling
+- Responsive images with proper sizing
+- Hardware acceleration for smooth animations
+
+## 📄 Pages Overview
+
+1. **Home** - Hero slideshow, statistics, introduction, projects preview
+2. **About** - Company story, team members, philosophy, statistics
+3. **Projects** - Portfolio gallery with category filtering
+4. **Services** - Service offerings, process steps, pricing information
+5. **Journal** - Blog articles with categories and newsletter signup
+6. **Contact** - Contact form, studio information, testimonials
+
+## 🚀 Deployment
 
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+Check out the [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+
+## 📝 License
+
+This project is for demonstration purposes. All images and content are used for educational purposes only.
