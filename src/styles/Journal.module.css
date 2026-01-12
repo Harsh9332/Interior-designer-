@@ -1,4 +1,16 @@
 /* ========================================
+   CUSTOM FONTS
+   ======================================== */
+
+@font-face {
+  font-family: 'Brown Sugar';
+  src: url('/fonts/brown-sugar.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ========================================
    LUXURY JOURNAL PAGE - COMPLETE STYLES
    ======================================== */
 
@@ -74,9 +86,9 @@
 }
 
 .categoriesTitle {
-  font-family: "Playfair Display", serif;
+  font-family: "Brown Sugar", "Playfair Display", serif;
   font-size: clamp(2.5rem, 5vw, 4rem);
-  font-weight: 700;
+  font-weight: 400;
   color: #1a1a1a;
   margin-bottom: 2rem;
   letter-spacing: 0.02em;
@@ -252,9 +264,9 @@
 }
 
 .featuredSectionTitle {
-  font-family: "Playfair Display", serif;
+  font-family: "Brown Sugar", "Playfair Display", serif;
   font-size: clamp(2.5rem, 5vw, 4rem);
-  font-weight: 700;
+  font-weight: 400;
   color: #1a1a1a;
   margin-bottom: 1.5rem;
   letter-spacing: 0.02em;
@@ -356,9 +368,9 @@
 }
 
 .featuredTitle {
-  font-family: "Playfair Display", serif;
+  font-family: "Brown Sugar", "Playfair Display", serif;
   font-size: clamp(2rem, 4vw, 3.5rem);
-  font-weight: 700;
+  font-weight: 500;
   color: #1a1a1a;
   margin-bottom: 1.5rem;
   line-height: 1.2;
@@ -491,9 +503,9 @@
 }
 
 .articlesTitle {
-  font-family: "Playfair Display", serif;
+  font-family: "Brown Sugar", "Playfair Display", serif;
   font-size: clamp(2.5rem, 5vw, 4rem);
-  font-weight: 700;
+  font-weight: 400;
   color: #1a1a1a;
   margin-bottom: 1.5rem;
   letter-spacing: 0.02em;
@@ -606,9 +618,9 @@
 }
 
 .newsletterTitle {
-  font-family: "Playfair Display", serif;
+  font-family: "Brown Sugar", "Playfair Display", serif;
   font-size: clamp(2.5rem, 5vw, 4rem);
-  font-weight: 700;
+  font-weight: 400;
   color: white;
   margin-bottom: 2rem;
   line-height: 1.2;

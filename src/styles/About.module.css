@@ -1,4 +1,16 @@
 /* ========================================
+   CUSTOM FONTS
+   ======================================== */
+
+@font-face {
+  font-family: "Brown Sugar";
+  src: url("/fonts/brown-sugar.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ========================================
    LUXURY ABOUT PAGE - COMPLETE STYLES
    ======================================== */
 
@@ -91,9 +103,9 @@
 }
 
 .storyTitle {
-  font-family: "Playfair Display", serif;
+  font-family: "Brown Sugar", "Playfair Display", serif;
   font-size: clamp(2.5rem, 5vw, 4.5rem);
-  font-weight: 700;
+  font-weight: 400;
   line-height: 1.1;
   margin-bottom: 2rem;
   color: #1a1a1a;
@@ -397,9 +409,9 @@
 }
 
 .philosophyTitle {
-  font-family: "Playfair Display", serif;
+  font-family: "Brown Sugar", "Playfair Display", serif;
   font-size: clamp(2.5rem, 5vw, 4.5rem);
-  font-weight: 700;
+  font-weight: 400;
   margin-bottom: 1.5rem;
   color: white;
   letter-spacing: 0.02em;
@@ -609,9 +621,9 @@
 }
 
 .sectionTitle {
-  font-family: "Playfair Display", serif;
+  font-family: "Brown Sugar", "Playfair Display", serif;
   font-size: clamp(2.5rem, 5vw, 4.5rem);
-  font-weight: 700;
+  font-weight: 400;
   margin-bottom: 1.5rem;
   color: #1a1a1a;
   letter-spacing: 0.02em;
@@ -767,7 +779,7 @@
 }
 
 .memberName {
-  font-family: "Playfair Display", serif;
+  font-family: "Brown Sugar", "Playfair Display", serif;
   font-size: 1.6rem;
   font-weight: 600;
   margin-bottom: 0.5rem;
@@ -805,8 +817,6 @@
   max-height: 150px;
 }
 
-
-
 /* ========== RESPONSIVE DESIGN ========== */
 
 /* Large Tablets */
@@ -841,8 +851,6 @@
     grid-template-columns: repeat(2, 1fr);
     gap: 3rem;
   }
-
-
 }
 
 /* Tablets */
@@ -892,8 +900,6 @@
   .memberBio {
     max-height: 150px;
   }
-
-
 }
 
 /* Mobile Devices */
@@ -973,8 +979,6 @@
   .memberName {
     font-size: 1.4rem;
   }
-
-
 }
 
 /* Very Small Mobile */

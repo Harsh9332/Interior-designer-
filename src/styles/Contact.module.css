@@ -1,4 +1,16 @@
 /* ========================================
+   CUSTOM FONTS
+   ======================================== */
+
+@font-face {
+  font-family: 'Brown Sugar';
+  src: url('/fonts/brown-sugar.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ========================================
    LUXURY CONTACT PAGE - COMPLETE STYLES
    ======================================== */
 
@@ -166,9 +178,9 @@
 }
 
 .title {
-  font-family: "Playfair Display", serif;
+  font-family: "Brown Sugar", "Playfair Display", serif;
   font-size: 3.5rem;
-  font-weight: 700;
+  font-weight: 400;
   color: #1a1a1a;
   margin: 1rem 0;
   line-height: 1.2;
@@ -730,9 +742,9 @@ textarea.inputField {
 }
 
 .success h3 {
-  font-family: "Playfair Display", serif;
+  font-family: "Brown Sugar", "Playfair Display", serif;
   font-size: 2.5rem;
-  font-weight: 700;
+  font-weight: 500;
   color: #1a1a1a;
   margin-bottom: 1.5rem;
   letter-spacing: 0.02em;

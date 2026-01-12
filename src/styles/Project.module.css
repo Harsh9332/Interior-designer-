@@ -1,4 +1,16 @@
 /* ========================================
+   CUSTOM FONTS
+   ======================================== */
+
+@font-face {
+  font-family: 'Brown Sugar';
+  src: url('/fonts/brown-sugar.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ========================================
    LUXURY PORTFOLIO PAGE - COMPLETE STYLES
    ======================================== */
 
@@ -75,9 +87,9 @@
 }
 
 .filterTitle {
-  font-family: "Playfair Display", serif;
+  font-family: "Brown Sugar", "Playfair Display", serif;
   font-size: clamp(2.5rem, 5vw, 4rem);
-  font-weight: 700;
+  font-weight: 400;
   color: #1a1a1a;
   margin-bottom: 1.5rem;
   letter-spacing: 0.02em;
@@ -417,9 +429,9 @@
 }
 
 .statsTitle {
-  font-family: "Playfair Display", serif;
+  font-family: "Brown Sugar", "Playfair Display", serif;
   font-size: clamp(2.5rem, 5vw, 4rem);
-  font-weight: 700;
+  font-weight: 400;
   color: white;
   margin-bottom: 1.5rem;
   letter-spacing: 0.02em;

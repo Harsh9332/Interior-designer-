@@ -150,6 +150,13 @@ export default function Home() {
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="icon" href="/favicon.ico" />
         <link
+          rel="preload"
+          href="/fonts/brown-sugar.woff2"
+          as="font"
+          type="font/woff2"
+          crossOrigin="anonymous"
+        />
+        <link
           href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap"
           rel="stylesheet"
         />
@@ -158,11 +165,8 @@ export default function Home() {
       <main className={styles.main}>
         {/* Hero Section */}
         <Hero
-          title="ELEGANTI"
-          subtitle="Luxury Interior Design & Architecture"
-          showButton={true}
-          buttonText="Discover Our Work"
-          buttonLink="/portfolio"
+          title="Luxury Interior Design"
+          showButton={false}
           autoplay={true}
         />
 

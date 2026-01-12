@@ -1,4 +1,16 @@
 /* ========================================
+   CUSTOM FONTS
+   ======================================== */
+
+@font-face {
+  font-family: 'Brown Sugar';
+  src: url('/fonts/brown-sugar.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ========================================
    LUXURY SERVICES PAGE - COMPLETE STYLES
    ======================================== */
 
@@ -70,9 +82,9 @@
 }
 
 .introTitle {
-  font-family: "Playfair Display", serif;
+  font-family: "Brown Sugar", "Playfair Display", serif;
   font-size: clamp(2.5rem, 5vw, 4rem);
-  font-weight: 700;
+  font-weight: 400;
   color: #1a1a1a;
   margin-bottom: 2rem;
   line-height: 1.2;
@@ -255,9 +267,9 @@
 }
 
 .serviceTitle {
-  font-family: "Playfair Display", serif;
+  font-family: "Brown Sugar", "Playfair Display", serif;
   font-size: clamp(2rem, 4vw, 3rem);
-  font-weight: 700;
+  font-weight: 500;
   color: #1a1a1a;
   margin-bottom: 1.5rem;
   line-height: 1.2;
@@ -374,9 +386,9 @@
 }
 
 .processTitle {
-  font-family: "Playfair Display", serif;
+  font-family: "Brown Sugar", "Playfair Display", serif;
   font-size: clamp(2.5rem, 5vw, 4rem);
-  font-weight: 700;
+  font-weight: 400;
   color: #1a1a1a;
   margin-bottom: 1.5rem;
   line-height: 1.2;
@@ -594,9 +606,9 @@
 }
 
 .feesTitle {
-  font-family: "Playfair Display", serif;
+  font-family: "Brown Sugar", "Playfair Display", serif;
   font-size: clamp(2.5rem, 5vw, 4rem);
-  font-weight: 700;
+  font-weight: 400;
   color: white;
   margin-bottom: 2rem;
   line-height: 1.2;

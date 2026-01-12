@@ -3,16 +3,48 @@ import Image from "next/image";
 import { useState, useEffect } from "react";
 import styles from "@/styles/Hero.module.css";
 
-// Local Interior Design Images
+// Local Interior Design Images with titles and subtitles
 const heroImages = [
-  "/images/LIVING ROOM CAM 01 .jpg",
-  "/images/MASTER BEDROOM CAM 01.jpg",
-  "/images/KITCHEN VIEW 01.jpg",
-  "/images/MASTER BEDROOM 1.jpg",
-  "/images/DAUGHTER BEDROOM CAM 01.jpg",
-  "/images/SONS BEDROOM CAM 01.jpg",
-  "/images/PARENTS BEDROOM .jpg",
-  "/images/MASTER BATHROOM 001.jpg",
+  {
+    src: "/images/LIVING ROOM CAM 01 .jpg",
+    title: "Living Room Design",
+    subtitle: "Elegant living spaces that inspire",
+  },
+  {
+    src: "/images/MASTER BEDROOM CAM 01.jpg",
+    title: "Master Bedroom Suite",
+    subtitle: "Luxurious bedrooms for perfect rest",
+  },
+  {
+    src: "/images/KITCHEN VIEW 01.jpg",
+    title: "Modern Kitchen Design",
+    subtitle: "Modern kitchens for culinary excellence",
+  },
+  {
+    src: "/images/MASTER BEDROOM 1.jpg",
+    title: "Luxury Bedroom",
+    subtitle: "Sophisticated design meets comfort",
+  },
+  {
+    src: "/images/DAUGHTER BEDROOM CAM 01.jpg",
+    title: "Daughter's Bedroom",
+    subtitle: "Youthful spaces with timeless appeal",
+  },
+  {
+    src: "/images/SONS BEDROOM CAM 01.jpg",
+    title: "Son's Bedroom",
+    subtitle: "Creative environments for growing minds",
+  },
+  {
+    src: "/images/PARENTS BEDROOM .jpg",
+    title: "Parents Bedroom",
+    subtitle: "Serene retreats for ultimate relaxation",
+  },
+  {
+    src: "/images/MASTER BATHROOM 001.jpg",
+    title: "Master Bathroom",
+    subtitle: "Spa-like bathrooms for daily luxury",
+  },
 ];
 
 export default function Hero({
@@ -25,16 +57,10 @@ export default function Hero({
   autoplay = true,
 }) {
   const [currentImage, setCurrentImage] = useState(0);
-  const [isAnimating, setIsAnimating] = useState(false);
-
   useEffect(() => {
     if (!backgroundImage && autoplay) {
       const interval = setInterval(() => {
-        setIsAnimating(true);
-        setTimeout(() => {
-          setCurrentImage((prev) => (prev + 1) % heroImages.length);
-          setIsAnimating(false);
-        }, 600);
+        setCurrentImage((prev) => (prev + 1) % heroImages.length);
       }, 5000);
 
       return () => clearInterval(interval);
@@ -42,31 +68,29 @@ export default function Hero({
   }, [backgroundImage, autoplay]);
 
   const handleDotClick = (index) => {
-    if (index !== currentImage) {
-      setIsAnimating(true);
-      setTimeout(() => {
-        setCurrentImage(index);
-        setIsAnimating(false);
-      }, 600);
-    }
+    setCurrentImage(index);
   };
 
-  const displayImages = backgroundImage ? [backgroundImage] : heroImages;
+  const displayImages = backgroundImage
+    ? [{ src: backgroundImage, title, subtitle }]
+    : heroImages;
+  const currentTitle = displayImages[currentImage]?.title || title;
+  const currentSubtitle = displayImages[currentImage]?.subtitle || subtitle;
 
   return (
     <section className={styles.hero}>
       {/* Background Slideshow */}
       <div className={styles.heroBackground}>
-        {displayImages.map((image, index) => (
+        {displayImages.map((imageData, index) => (
           <div
             key={index}
             className={`${styles.slide} ${
               index === currentImage ? styles.active : ""
-            } ${isAnimating ? styles.animating : ""}`}
+            }`}
           >
             <Image
-              src={image}
-              alt={`${title} - Slide ${index + 1}`}
+              src={imageData.src}
+              alt={`${currentTitle} - Slide ${index + 1}`}
               fill
               sizes="100vw"
               style={{ objectFit: "cover" }}
@@ -82,49 +106,16 @@ export default function Hero({
         <div className={styles.overlayVignette} />
       </div>
 
-      {/* Decorative Corner Frames */}
-      <div className={styles.decorativeCorners}>
-        <div className={styles.corner} data-corner="tl" />
-        <div className={styles.corner} data-corner="tr" />
-        <div className={styles.corner} data-corner="bl" />
-        <div className={styles.corner} data-corner="br" />
-      </div>
-
-      {/* Main Content */}
-      <div className={styles.heroContent}>
+      {/* Main Content - Left Bottom */}
+      <div className={styles.heroContentLeft}>
         <div className={styles.contentInner}>
-          {/* Top Ornament */}
-          <div className={styles.ornamentTop}>
-            <svg viewBox="0 0 200 40" fill="none">
-              <path
-                d="M10 20 Q 30 5, 50 20 T 90 20 M110 20 Q 130 5, 150 20 T 190 20"
-                stroke="#d4af37"
-                strokeWidth="2"
-                strokeLinecap="round"
-              />
-              <circle cx="100" cy="20" r="3" fill="#d4af37" />
-            </svg>
-          </div>
+          {/* Dynamic Title */}
+          <h1 className={styles.title}>{currentTitle}</h1>
 
-          {/* Label */}
-          <span className={styles.label}>Luxury Interior Design</span>
-
-          {/* Title */}
-          <h1 className={styles.title}>{title}</h1>
-
-          {/* Title Divider */}
-          <div className={styles.titleDivider}>
-            <svg viewBox="0 0 150 10" fill="none">
-              <path
-                d="M0 5 Q 37.5 0, 75 5 T 150 5"
-                stroke="white"
-                strokeWidth="2"
-              />
-            </svg>
-          </div>
-
-          {/* Subtitle */}
-          {subtitle && <p className={styles.subtitle}>{subtitle}</p>}
+          {/* Dynamic Subtitle */}
+          {currentSubtitle && (
+            <p className={styles.subtitle}>{currentSubtitle}</p>
+          )}
 
           {/* Button */}
           {showButton && (
@@ -139,18 +130,6 @@ export default function Hero({
               </svg>
             </Link>
           )}
-
-          {/* Bottom Ornament */}
-          <div className={styles.ornamentBottom}>
-            <svg viewBox="0 0 100 20" fill="none">
-              <path
-                d="M10 10 L30 10 M35 5 L40 10 L35 15 M45 10 L65 10"
-                stroke="#d4af37"
-                strokeWidth="2"
-                strokeLinecap="round"
-              />
-            </svg>
-          </div>
         </div>
       </div>
 
@@ -171,8 +150,6 @@ export default function Hero({
               </button>
             ))}
           </div>
-
-
         </div>
       )}
 
@@ -182,30 +159,6 @@ export default function Hero({
           <div className={styles.scrollWheel} />
         </div>
         <span className={styles.scrollText}>Scroll to Explore</span>
-      </div>
-
-      {/* Floating Particles */}
-      <div className={styles.floatingParticles}>
-        <div
-          className={styles.particle}
-          style={{ top: "20%", left: "10%", animationDelay: "0s" }}
-        />
-        <div
-          className={styles.particle}
-          style={{ top: "40%", right: "15%", animationDelay: "2s" }}
-        />
-        <div
-          className={styles.particle}
-          style={{ bottom: "30%", left: "20%", animationDelay: "4s" }}
-        />
-        <div
-          className={styles.particle}
-          style={{ top: "60%", right: "25%", animationDelay: "1s" }}
-        />
-        <div
-          className={styles.particle}
-          style={{ bottom: "20%", right: "30%", animationDelay: "3s" }}
-        />
       </div>
     </section>
   );

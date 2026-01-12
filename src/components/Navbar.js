@@ -6,7 +6,7 @@ import styles from "@/styles/Navbar.module.css";
 const navLinks = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
-  { href: "/projects", label: "Projects" },
+  { href: "/projects", label: "Portfolio" },
   { href: "/services", label: "Services" },
   { href: "/journal", label: "Journal" },
   { href: "/contact", label: "Contact" },
