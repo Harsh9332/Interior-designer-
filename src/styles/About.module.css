@@ -665,41 +665,6 @@
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
 }
 
-.memberImage::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, transparent 40%, rgba(0, 0, 0, 0.8) 100%);
-  z-index: 1;
-  opacity: 0;
-  transition: opacity 0.5s ease;
-}
-
-.teamMember:hover .memberImage::before,
-.teamMember.active .memberImage::before {
-  opacity: 1;
-}
-
-.memberImage::after {
-  content: "";
-  position: absolute;
-  top: 1.5rem;
-  left: 1.5rem;
-  right: 1.5rem;
-  bottom: 1.5rem;
-  border: 2px solid white;
-  z-index: 2;
-  opacity: 0;
-  transform: scale(0.9);
-  transition: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
-}
-
-.teamMember:hover .memberImage::after,
-.teamMember.active .memberImage::after {
-  opacity: 0.6;
-  transform: scale(1);
-}
-
 .memberImage img {
   transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
@@ -707,52 +672,6 @@
 .teamMember:hover .memberImage img,
 .teamMember.active .memberImage img {
   transform: scale(1.1);
-}
-
-/* Member Overlay & Social */
-.memberOverlay {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
-  padding-bottom: 2rem;
-  z-index: 3;
-}
-
-.memberSocial {
-  display: flex;
-  gap: 1rem;
-  opacity: 0;
-  transform: translateY(20px);
-  transition: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
-}
-
-.teamMember:hover .memberSocial,
-.teamMember.active .memberSocial {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-.memberSocial a {
-  width: 45px;
-  height: 45px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: white;
-  color: #1a1a1a;
-  border-radius: 50%;
-  text-decoration: none;
-  transition: all 0.3s ease;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-}
-
-.memberSocial a:hover {
-  background: linear-gradient(135deg, #b08d57 0%, #d4af37 100%);
-  color: white;
-  transform: translateY(-5px);
-  box-shadow: 0 8px 20px rgba(176, 141, 87, 0.4);
 }
 
 /* Member Info */
@@ -884,11 +803,12 @@
   }
 
   .principles {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
   }
 
   .principle {
-    padding: 3rem 2rem;
+    padding: 2.5rem 1.5rem;
   }
 
   .teamGrid {
@@ -951,16 +871,26 @@
     font-size: 2.5rem;
   }
 
+  .statsContainer {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+
   .statItem {
-    padding: 3rem 1.5rem;
+    padding: 2rem 1rem;
   }
 
   .statNumber {
-    font-size: 3rem;
+    font-size: 2.5rem;
+  }
+
+  .principles {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
   }
 
   .principle {
-    padding: 2.5rem 1.5rem;
+    padding: 2rem 1rem;
   }
 
   .principleIcon {
@@ -974,6 +904,11 @@
 
   .principle h3 {
     font-size: 1.4rem;
+  }
+
+  .teamGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
   }
 
   .memberName {

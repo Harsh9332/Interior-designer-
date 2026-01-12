@@ -700,10 +700,23 @@
 
   .processGrid {
     grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
   }
 
   .stepArrow {
     display: none;
+  }
+}
+
+/* Medium Tablets */
+@media (max-width: 1000px) {
+  .processGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem;
+  }
+
+  .processStep {
+    padding: 2.5rem 2rem;
   }
 }
 
@@ -748,9 +761,23 @@
   .serviceFeatures {
     grid-template-columns: 1fr;
   }
+}
 
+/* Small Tablets */
+@media (max-width: 768px) {
   .processGrid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  .processStep {
+    padding: 2.5rem 2rem;
+  }
+
+  .processHeader {
+    margin-bottom: 4rem;
   }
 }
 
@@ -812,17 +839,17 @@
   }
 
   .processGrid {
-    grid-template-columns: 1fr;
-    gap: 2rem;
+    max-width: 400px;
   }
 
   .processStep {
-    padding: 2.5rem 1.5rem;
+    padding: 2rem 1.5rem;
   }
 
   .stepIconWrapper {
     width: 70px;
     height: 70px;
+    margin-bottom: 1.5rem;
   }
 
   .stepIcon {
@@ -836,6 +863,11 @@
 
   .stepTitle {
     font-size: 1.2rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .stepDescription {
+    font-size: 0.9rem;
   }
 
   .feesLink {
